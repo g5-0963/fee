@@ -1,0 +1,60 @@
+Ques 1:- Describe any three Apps u have created in class ?
+Ans :-> 
+1. ------- Movie App --------- 
+We learned API fetching :- 
+Axios – Fetch movie data from API.
+useState – Store and manage data.
+useEffect – Handle API calls.
+Search & Filtering – Find movies by title.
+Debouncing – Delay search for better performance.
+Pagination – Load movies page by page.
+Infinite Scroll – Load more movies while scrolling.
+
+2.  -------- Carousel ----------
+In this we learned :-
+Swiper – Create a slider.
+SwiperSlide – Display each image as a slide.
+Navigation – Add next/previous buttons.
+Pagination – display large data in smaller pages.
+Autoplay – Automatically change slides.
+Loop – Continuously repeat the slides.
+Props – Pass imageUrls from parent component.
+map() – Display all images dynamically.
+
+3.  --------- Inventory App -----------
+In this app we learned :- 
+Variables – Store data.
+Arrays – Store multiple values.
+Objects – Store related data as key-value pairs.
+Functions – Reusable block code.
+Loops – Repeat code.
+Callback - Function passed as an argument to another function.
+Arrow Functions – Shorter way to write the function.
+Array Methods – push(), forEach(), etc.
+Type Conversion – Convert string to number parseInt().
+
+ 
+Ques 2:- Answer should include why (utilization) ?
+1. Routing :->
+To navigate between pages/components.
+To give each page a separate URL.
+To avoid full-page reloads.
+To make the app organized and user-friendly.
+
+2. Global State Management :->
+To share and update common data between components without prop drilling.
+Example:- Zustand 
+Zustand is a lightweight React library. 
+To manage global State easily .
+
+3. API (Application programming interface) :->
+To fetch data from a server.
+To send data to a server.
+To connect frontend and backend.
+To exchange data between applications.
+
+4. Pagination :->
+To display large data in smaller pages.
+To reduce loading time.
+To improve performance.
+To make data easier to navigate.
