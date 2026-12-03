@@ -4,7 +4,7 @@ Ans :->
 We learned API fetching :- 
 Axios – Fetch movie data from API.
 useState – Store and manage data.
-useEffect – Handle API calls.
+useEffect – fetch movies when the app loads..
 Search & Filtering – Find movies by title.
 Debouncing – Delay search for better performance.
 Pagination – Load movies page by page.
