@@ -1,0 +1,28 @@
+                                                                          ------------RAILSYNC PROJECT-----------
+     
+                                                               "One classroom door closes, but a world of possibilities opens."
+        
+Ques01 :- What is the project ?
+Ans:- RailSync is a railway reservation and passenger management system developed using HTML,CSS , JS , REACT and MySQL. 
+      In which manages train search, seat booking, passenger details, payment, and booking confirmation.
+
+Ques02 :- What is use of project ?
+Ans:- The main use of RailSync is to digitize and simplify the railway reservation process.
+It allows users to:
+-  Search for available trains
+-  View train details and schedules
+-  Check and select available seats
+-  Add passenger details
+-  Book tickets
+- Make and record payments
+- Get booking confirmation
+- store passenger, train, booking, and payment data securely in the database
+
+Ques03:- Five functionality of the project ?
+Ans:-  Functionality Of the project :- 
+1. Train Search – Search trains based on source, destination, and travel date.
+2. Train Details – View train number, name, timing, class, fare, and availability.
+3. Seat Selection – Check available seats and select a preferred seat.
+4. Passenger & Booking Management – Enter passenger details and create a railway booking.
+5. Payment & Confirmation – Process payment and generate booking confirmation.
+
